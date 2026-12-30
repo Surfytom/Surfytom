@@ -19,4 +19,4 @@
 I have recently completed my Masters in Artificial Intelligence where I was awarded a distinction. I also have a BSc in Computer Science where I was awarded a first. I love learning new technologies and am currently diving into to the world of 3D graphics.
 
 ## Contact Me
-[LinkedIn](https://www.linkedin.com/in/tom-hodgkins-msc-a9ba301b5/)
+[LinkedIn](https://www.linkedin.com/in/tom-hodgkins-a9ba301b5/)
